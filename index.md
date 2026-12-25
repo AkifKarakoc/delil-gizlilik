@@ -5,7 +5,7 @@ lang: tr
 
 # Gizlilik Politikası
 
-Son güncelleme: 1 Aralık 2026
+Son güncelleme: 19 Aralık 2026
 
 Bu politika, **Delil** mobil oyununun ("Uygulama") hangi kişisel
 verileri işlediğini, neden işlediğini ve haklarınızı açıklar. 6698 sayılı
@@ -39,9 +39,11 @@ deposunda tutulur. Bu veriler bize iletilmez ve bizim erişimimizde değildir.
 
 Cihazınızın yedekleme ayarı açıksa bu veriler, telefon değiştirdiğinizde
 ilerlemeniz kaybolmasın diye işletim sisteminin yedeğine (Android'de Google
-hesabınızın yedeği, iOS'ta iCloud) dahil edilir. Bu yedeği Google ya da
-Apple, sizinle aralarındaki sözleşmeye göre saklar; biz erişemeyiz.
-Yedeklemeyi cihazınızın ayarlarından kapatabilirsiniz.
+hesabınızın yedeği, iOS'ta iCloud) dahil edilir. Android'de yedeğe yalnızca
+oyunun bu kaydı girer; analiz, hata raporu ve reklam hizmetlerinin verileri
+girmez. Bu yedeği Google ya da Apple, sizinle aralarındaki sözleşmeye göre
+saklar; biz erişemeyiz. Yedeklemeyi cihazınızın ayarlarından
+kapatabilirsiniz.
 
 Uygulamayı silmek cihazdaki bu verileri siler.
 
@@ -78,8 +80,10 @@ olarak görürüz; kimliğinizi tespit etmeye çalışmayız.
 
 ### 4.3 Google AdMob (reklamlar)
 
-- **Ne zaman:** Ücretsiz yardım hakkınız bittiğinde, isterseniz ek yardım
-  için ödüllü reklam izleyebilirsiniz; bu tamamen isteğe bağlıdır. Ayrıca
+- **Ne zaman:** Ücretsiz yardım hakkınız bittiğinde ek yardım için, bir
+  vakayı ilk kez çözdüğünüzde ya da günlük hediyeyi aldığınızda kazandığınız
+  coini ikiye katlamak için ödüllü reklam izleyebilirsiniz; bu tamamen
+  isteğe bağlıdır. Ayrıca
   bazı vakaların bitiminde, oyun sırasında değil, geçiş reklamı
   gösterilebilir. Geçiş reklamları tek seferlik bir satın almayla
   kaldırılabilir.
